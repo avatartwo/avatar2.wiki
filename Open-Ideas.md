@@ -6,3 +6,4 @@ Maintenance:
 
 Documentation:
 * Architecture/developer documentation
+* Update handbook about plugins
