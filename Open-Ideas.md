@@ -9,3 +9,6 @@ Documentation:
 * Architecture/developer documentation
 * Contributing.md
 * Update handbook about plugins
+
+Bug Fixes:
+* Add support for file_bytes and file_offset arguments to the configurable machine in Panda (https://github.com/avatartwo/avatar-qemu/commit/1f7309e7079fd572597bddac79db4a66da0bb158)
