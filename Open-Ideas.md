@@ -4,9 +4,11 @@ Functional:
 Code quality:
 * use of typing?
 * Integration of black8 in workflow?
+* Re-think definition of registers in arch classes
 
 Documentation:
 * Architecture/developer documentation
+* Arch subsystem (why are registers defined as they are?)
 * Contributing.md
 * Update handbook about plugins
 * Automatically push auto-generated doc on commit on main. (CI?)
