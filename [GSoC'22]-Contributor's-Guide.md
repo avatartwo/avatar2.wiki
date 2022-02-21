@@ -40,3 +40,7 @@ To get a first overview of the framework and its capabilities, we recommend to c
 - The avatar2 paper [[link](https://www.s3.eurecom.fr/docs/bar18_muench.pdf)]
 - The avatar2 handbook [[link](https://github.com/avatartwo/avatar2/tree/main/handbook)]
 - Marius’ 34c3 Talk [[link](https://media.ccc.de/v/34c3-9195-avatar)]
+
+## Project Ideas
+
+You can find the proposed ideas on the [project idea page](https://github.com/avatartwo/avatar2/wiki/%5BGSoC'22%5D-Project-Ideas).
