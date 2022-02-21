@@ -34,10 +34,9 @@ Marius is a post-doctoral researcher at the Vrije Universiteit Amsterdam and sta
 His research interests include the (in-)security of embedded systems, as well as binary & microarchitectural exploitation.
 Most recently, he used the avatar2 framework to enable the analysis of the cellular baseband firmware integrated in modern smartphones.
 
-Aurélien Francillon is an associate professor at EURECOM.
-He did not only serve as PhD advisor for both Paul and Marius, but also assisted in the development of avatar2 from the very beginning.
+Aurélien Francillon is a professor at EURECOM.
+He did not only serve as PhD advisor for both Paul and Marius, but was involved in avatar one and avatar2 designs from the very beginning.
 In the scope of GSoC 2022 he plans to assist as “invisible hand” in the background and is happy to join in as backup mentor when needed.
-
 
 ## Where to learn more?
 
