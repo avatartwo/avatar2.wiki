@@ -48,7 +48,7 @@ This project aims to reimplement and replace the core architecture using Rust, a
 
 **Mentors:**
 
-Marius Muench (m.muench@vu.nl) & Paul Olivier (paul.olivier@eurecom.fr)
+Marius Muench (m.muench@vu.nl) & Paul Olivier (paul.olivier@eurecom.fr) & Aurélien Francillon (aurelien.francillon@eurecom.fr)
 
 **Project description:**
 
