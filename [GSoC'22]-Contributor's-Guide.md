@@ -25,7 +25,7 @@ Additionally, if your project involves interaction with physical hardware, we wi
 
 ## Who are we?
 
-The current core developers of avatar2 are Paul Olivier and Marius Muench.
+The current core developers of avatar2 are Paul Olivier and Marius Muench, who are both motivated to mentor GSoC’22 projects.
 
 Paul is an active PhD student at EURECOM, and started his journey as researcher in 2019.
 His research interests include system security and in particular areas of embedded systems and vulnerability discovery.
@@ -33,6 +33,11 @@ His research interests include system security and in particular areas of embedd
 Marius is a post-doctoral researcher at the Vrije Universiteit Amsterdam and started the avatar2 project during his PhD studies.
 His research interests include the (in-)security of embedded systems, as well as binary & microarchitectural exploitation.
 Most recently, he used the avatar2 framework to enable the analysis of the cellular baseband firmware integrated in modern smartphones.
+
+Aurélien Francillon is an associate professor at EURECOM.
+He did not only serve as PhD advisor for both Paul and Marius, but also assisted in the development of avatar2 from the very beginning.
+In the scope of GSoC 2022 he plans to assist as “invisible hand” in the background and is happy to join in as backup mentor when needed.
+
 
 ## Where to learn more?
 
