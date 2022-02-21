@@ -1,3 +1,5 @@
+Avatar2 is applying to the Google Summer of Code 2022! While we do not know whether we will be accepted as an organization, we are happy to share our project ideas publicly - after all, all of them would benefit the framework!
+
 ---
 ## **Project title: _avatar2.rs: Bringing Rust to avatar2’s core_**
 
