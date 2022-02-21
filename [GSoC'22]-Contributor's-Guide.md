@@ -14,7 +14,7 @@ Please send your application through the GSoC application process and make sure 
 
 Beyond this, feel free to shoot us an email to avatar2.framework@gmail.com to receive an invite to our slack.
 Over there, you will be able to directly chat with us and are more than welcome to ask any question regarding avatar2 you may have. 
-Please be also aware that we may want to coordinate a small chat with you after receiving your application to learn a bit more about you/
+Please be also aware that we may want to coordinate a small chat with you after receiving your application to learn a bit more about you.
 
 ## What to expect?
 
