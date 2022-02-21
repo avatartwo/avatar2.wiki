@@ -1,7 +1,7 @@
 Avatar2 is applying to the Google Summer of Code 2022! While we do not know whether we will be accepted as an organization, we are happy to share our project ideas publicly - after all, all of them would benefit the framework!
 
 ---
-## **Project title: _avatar2.rs: Bringing Rust to avatar2’s core_**
+## avatar2.rs: Bringing Rust to avatar2’s core
 
 **Project size:** Large 350h
 
@@ -38,7 +38,7 @@ This project aims to reimplement and replace the core architecture using Rust, a
 
 ---
 
-## **Project title: _Continuous Integration for tests on physical devices_**
+## Continuous Integration for tests on physical devices
 
 **Project size:** Medium 175h
 
@@ -74,7 +74,7 @@ On success, this project would not only allow more realistic integration tests b
 
 ---
 
-## **Project title: _Transitioning to standalone avatar2-targets_**
+## Transitioning to standalone avatar2-targets
 
 **Project size:** Medium 175h
 
@@ -110,7 +110,7 @@ To offer improved flexibility for such efforts, this project would investigate h
 
 ---
 
-## **Project title: _Better symbolic execution integration_**
+## Better symbolic execution integration
 
 **Project size:** Flexible - both Medium (175h) and Large (350h) are possible
 
@@ -146,7 +146,7 @@ This project would either look into updating and extending the existing angr-tar
 
 ---
 
-## **Project title: _Add new dynamic analysis endpoints_**
+## Add new dynamic analysis endpoints
 
 **Project size:** Medium 175h
 
