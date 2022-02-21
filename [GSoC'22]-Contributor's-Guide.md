@@ -1,6 +1,6 @@
 Avatar2 is applying to the Google Summer of Code 2022!
 
-While we do not know whether we will be accepted as an organization, we are happy to share our project ideas publicly - after all, all of them would benefit the framework!
+While we do not know whether we will be accepted as an organization, we are happy to share information on this publicly! You can find our ideas [here](https://github.com/avatartwo/avatar2/wiki/%5BGSoC'22%5D-Project-Ideas). Once you found any project which interests you (or have your own exciting idea), you can find the next steps on this page.
 
 ## How to apply?
 
@@ -37,6 +37,6 @@ Most recently, he used the avatar2 framework to enable the analysis of the cellu
 ## Where to learn more?
 
 To get a first overview of the framework and its capabilities, we recommend to check upon the following resources:
-- The avatar2 paper: https://www.s3.eurecom.fr/docs/bar18_muench.pdf
-- The avatar2 handbook: https://github.com/avatartwo/avatar2/tree/main/handbook
-- Marius’ 34c3 Talk: https://media.ccc.de/v/34c3-9195-avatar
+- The avatar2 paper [link](https://www.s3.eurecom.fr/docs/bar18_muench.pdf)
+- The avatar2 handbook [link](https://github.com/avatartwo/avatar2/tree/main/handbook)
+- Marius’ 34c3 Talk [link](https://media.ccc.de/v/34c3-9195-avatar)
