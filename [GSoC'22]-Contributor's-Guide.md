@@ -37,6 +37,6 @@ Most recently, he used the avatar2 framework to enable the analysis of the cellu
 ## Where to learn more?
 
 To get a first overview of the framework and its capabilities, we recommend to check upon the following resources:
-- The avatar2 paper [link](https://www.s3.eurecom.fr/docs/bar18_muench.pdf)
-- The avatar2 handbook [link](https://github.com/avatartwo/avatar2/tree/main/handbook)
-- Marius’ 34c3 Talk [link](https://media.ccc.de/v/34c3-9195-avatar)
+- The avatar2 paper [[link](https://www.s3.eurecom.fr/docs/bar18_muench.pdf)]
+- The avatar2 handbook [[link](https://github.com/avatartwo/avatar2/tree/main/handbook)]
+- Marius’ 34c3 Talk [[link](https://media.ccc.de/v/34c3-9195-avatar)]
