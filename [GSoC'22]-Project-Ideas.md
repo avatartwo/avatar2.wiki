@@ -1,4 +1,4 @@
-Avatar2 is applying to the Google Summer of Code 2022!
+Avatar2 applied to the Google Summer of Code 2022, but was unfortunately not selected as organization. Nonetheless, we keep our ideas here - if you are interested in approaching any of them, reach out to us!
 
 ---
 ## avatar2.rs: Bringing Rust to avatar2’s core
